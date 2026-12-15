@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Database Driver:** Fully migrated data persistence from SQLite (`better-sqlite3`) to PostgreSQL (`pg`).
 - **SQL Queries & Identifiers:** Adapted queries in `server.js` to PostgreSQL syntax (unquoted lowercase identifiers, parameter placeholders `$1`, explicit column aliases in TitleCase).
 - **Project Rebranding & Package Alignment:** Renamed package to `site-de-parcerias`, updated repository URLs, and revised `readme.md` architecture diagrams and setup instructions.
+- **Licensing (`LICENSE`, `readme.md`, `package.json`):** Adopted a proprietary **All Rights Reserved** license (`UNLICENSED` in `package.json`), restricting public visibility to portfolio and technical evaluation.
 
 #### Removed
 - Removed unused `better-sqlite3` dependency from `package.json` and `package-lock.json`.
@@ -36,6 +37,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Driver de Banco de Dados:** Migração completa da persistência de dados do SQLite (`better-sqlite3`) para o PostgreSQL (`pg`).
 - **Consultas SQL e Identificadores:** Adaptação das queries em `server.js` para a sintaxe do PostgreSQL (identificadores em minúsculo, placeholders `$1` e aliases TitleCase).
 - **Renomeação do Projeto e Documentação:** Alinhamento do nome do pacote para `site-de-parcerias`, atualização dos links do repositório e revisão completa do `readme.md`.
+- **Licenciamento (`LICENSE`, `readme.md`, `package.json`):** Adotada licença proprietária **All Rights Reserved** (`UNLICENSED` no `package.json`), restringindo a visibilidade pública a fins de portfólio e avaliação técnica.
 
 #### Removido
 - Removida a dependência não utilizada `better-sqlite3` do `package.json` e `package-lock.json`.

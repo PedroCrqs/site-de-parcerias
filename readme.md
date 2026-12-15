@@ -137,6 +137,14 @@ O repositório atualmente **não possui suíte de testes automatizados nem pipel
 
 ---
 
+### Licença
+
+Copyright (c) 2024-2026 Pedro Cerqueira ([PedroCrqs](https://github.com/PedroCrqs)). Todos os direitos reservados (*All Rights Reserved*).
+
+Este repositório é público exclusivamente para fins de portfólio e avaliação técnica. Nenhuma licença é concedida para copiar, modificar, redistribuir ou utilizar este software sem autorização prévia por escrito. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+---
+
 ## 🇺🇸 English
 
 ### Overview
@@ -265,3 +273,11 @@ This repository does **not currently include an automated test suite or CI workf
 
 - **Pedro Cerqueira** ([PedroCrqs](https://github.com/PedroCrqs)) — System architecture, Express backend, PostgreSQL/Google Drive integration, and production infrastructure.
 - **Karla Renata** ([karlarenatadev](https://github.com/karlarenatadev)) — `v2.0` frontend architecture, modular design system, and accessibility.
+
+---
+
+### License
+
+Copyright (c) 2024-2026 Pedro Cerqueira ([PedroCrqs](https://github.com/PedroCrqs)). All Rights Reserved.
+
+This repository is publicly visible solely for portfolio and technical evaluation purposes. No license is granted to copy, modify, redistribute, or use this software without prior written permission. See [LICENSE](LICENSE) for details.
